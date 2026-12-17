@@ -1,0 +1,29 @@
+{
+  "id": "23bdc8f9-3129-420e-a17b-abbe5ae1844e",
+  "name": "Interview",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "I can help you prepare for all common placement rounds. Choose one:\n\n• Technical interview — concepts from your target role.\n• Coding round — problem-solving practice.\n• HR interview — communication and behavioral questions.\n• Internship interviews — usually lighter, fundamentals + one project.\n\nTip: tell me your target role (for example, \"technical interview for frontend developer\") and I'll tailor the questions."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

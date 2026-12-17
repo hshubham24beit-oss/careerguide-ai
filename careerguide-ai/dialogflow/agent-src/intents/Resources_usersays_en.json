@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a83b9b33-0039-4601-9a16-75b371b80710",
+    "data": [
+      {
+        "text": "learning resources",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "35a9e642-d72a-48df-abbc-d84a24a7b3a6",
+    "data": [
+      {
+        "text": "where to learn",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "0fa0dea8-22b9-4f45-aab7-678529c755a5",
+    "data": [
+      {
+        "text": "free courses",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "96418389-f76c-4e9d-962a-e433400a1fd8",
+    "data": [
+      {
+        "text": "suggest websites",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "b5c650f0-39be-4ad7-8b2a-c7f2f4d16806",
+    "data": [
+      {
+        "text": "give me links",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "ad737c56-f7cd-4903-8c97-0308cc4045c9",
+    "data": [
+      {
+        "text": "free learning material",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "7d5e5a07-f15c-4d63-ba26-3ccc99bbed61",
+    "data": [
+      {
+        "text": "tutorials",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

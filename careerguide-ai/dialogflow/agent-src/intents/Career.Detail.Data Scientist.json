@@ -1,0 +1,29 @@
+{
+  "id": "787a7298-2453-49cc-b3b3-e2e50ddaf614",
+  "name": "Career.Detail.Data Scientist",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Data Scientist role.\n\nWhat the role involves\nUses statistics and machine learning to find patterns, predict outcomes and support decisions with evidence.\nKey skills to build\n• Python\n• Statistics & probability\n• SQL\n• pandas & NumPy\n• Machine learning algorithms\n• Model evaluation\n• Feature engineering\n• Communication\nTools & technologies\n• Python\n• Jupyter\n• scikit-learn\n• pandas / NumPy\n• Matplotlib / Seaborn\n• SQL\n• Kaggle\n• Git\n• MLflow (basics)\nGood beginner projects\n• House price prediction\n• Customer churn prediction\n• Customer segmentation\n• Sentiment analysis\n• Simple recommender system\n• A Kaggle learn competition notebook\nCareer progression\nIntern → Junior Data Scientist → Mid-level → Senior → ML Engineer / Data Science Lead / Research role."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

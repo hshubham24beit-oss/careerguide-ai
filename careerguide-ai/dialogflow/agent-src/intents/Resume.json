@@ -1,0 +1,29 @@
+{
+  "id": "0fd97167-6fdc-4e43-bf50-79e3f229fd96",
+  "name": "Resume",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Hello! Welcome to CareerGuide AI.\n\nI'm here to help you make better career decisions and prepare for your professional journey.\n\nI can help you with:\n1. Explore career opportunities\n2. Build a technical skill roadmap\n3. Find learning resources\n4. Prepare for interviews\n5. Improve your resume\n6. Get personalized career suggestions\n\nWhat would you like help with today?"
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

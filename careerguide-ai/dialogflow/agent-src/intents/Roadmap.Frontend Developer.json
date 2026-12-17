@@ -1,0 +1,29 @@
+{
+  "id": "bc9afdc6-c017-43c4-b6ff-86c201ae266c",
+  "name": "Roadmap.Frontend Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Frontend Developer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn semantic HTML and forms.\n• Master CSS Flexbox and Grid; build responsive layouts.\n• Learn JavaScript basics and DOM manipulation.\n• Recreate a simple website from a screenshot.\n2. Intermediate level\n• Learn React components, props, state and hooks.\n• Fetch and display data from REST APIs; handle loading and errors.\n• Use Tailwind CSS or CSS modules; manage forms and validation.\n• Practice Git branching and code reviews with a friend.\n3. Advanced level\n• Learn TypeScript and component typing.\n• Study accessibility (keyboard navigation, labels, contrast).\n• Optimize rendering and bundle size; add basic tests.\n• Learn a framework like Next.js and server-side rendering basics.\n4. Practice projects\n• Build a responsive e-commerce product page with filters and cart UI.\n• Build a dashboard with charts and dark mode.\n• Create a small component library (Button, Input, Modal, Table) with docs.\n5. Interview preparation\n• Explain Flexbox vs Grid with an example.\n• JavaScript: closures, event bubbling, promises, async/await.\n• React: hooks, keys, controlled inputs, avoiding re-renders.\n• How would you make a site accessible?\n• A small live coding task: build a component from a description."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

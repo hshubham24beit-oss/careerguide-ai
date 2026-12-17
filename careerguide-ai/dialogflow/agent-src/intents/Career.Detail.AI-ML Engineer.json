@@ -1,0 +1,29 @@
+{
+  "id": "9dc168ae-4815-411f-b96e-b182c8140a3d",
+  "name": "Career.Detail.AI/ML Engineer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the AI/ML Engineer role.\n\nWhat the role involves\nBuilds and deploys machine learning and AI systems — from training models to serving them reliably inside real products.\nKey skills to build\n• Python\n• ML & deep learning fundamentals\n• PyTorch or TensorFlow\n• Data pipelines\n• Model deployment & APIs\n• Docker & cloud basics\n• MLOps fundamentals\n• Linear algebra & calculus basics\nTools & technologies\n• Python\n• PyTorch / TensorFlow\n• scikit-learn\n• FastAPI\n• Hugging Face\n• Docker\n• Git\n• MLflow\n• AWS / GCP (basics)\nGood beginner projects\n• Image classifier\n• Retrieval-based chatbot (RAG)\n• Text summarizer\n• Recommendation API\n• Model served with FastAPI + Docker\nCareer progression\nIntern → Junior ML Engineer → Mid-level → Senior → ML Architect / MLOps Lead / Applied AI Engineer."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

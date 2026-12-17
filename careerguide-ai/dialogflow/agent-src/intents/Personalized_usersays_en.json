@@ -1,0 +1,74 @@
+[
+  {
+    "id": "66b1dfa7-1b9c-447d-bc17-867c254409f8",
+    "data": [
+      {
+        "text": "suggest a career for me",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "2d65b200-b24c-46aa-a6e3-7169539bd67d",
+    "data": [
+      {
+        "text": "which career is right for me",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "7b30052b-bdec-45a7-b18e-5f0002fae4d6",
+    "data": [
+      {
+        "text": "help me choose a career",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "575962a8-727b-4349-9a3c-331ad06c6b6f",
+    "data": [
+      {
+        "text": "I am confused about career",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "0a35a832-9d97-4ced-8c2c-14cbf6f4608f",
+    "data": [
+      {
+        "text": "career guidance for me",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "2401e6dc-dc2c-4bac-8d00-f96c8e6235bf",
+    "data": [
+      {
+        "text": "recommend a career",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

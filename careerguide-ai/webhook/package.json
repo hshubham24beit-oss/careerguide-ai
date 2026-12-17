@@ -1,0 +1,14 @@
+{
+  "name": "careerguide-ai-dialogflow-webhook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dialogflow ES fulfillment webhook for CareerGuide AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

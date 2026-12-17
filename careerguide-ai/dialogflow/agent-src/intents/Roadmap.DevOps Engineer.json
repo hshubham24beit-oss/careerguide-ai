@@ -1,0 +1,29 @@
+{
+  "id": "3318501e-ada4-4f5e-9b2b-2938bc77a4a2",
+  "name": "Roadmap.DevOps Engineer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for DevOps Engineer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn Linux commands and basic shell scripting.\n• Learn Git branching, merges and pull requests.\n• Understand CI vs CD and read a simple pipeline file.\n• Practice writing basic YAML.\n2. Intermediate level\n• Build Docker images and use Docker Compose.\n• Create GitHub Actions pipelines: test, build, deploy.\n• Deploy to a cloud free tier and manage secrets safely.\n• Set up Prometheus + Grafana basics and Terraform basics.\n3. Advanced level\n• Learn Kubernetes deployments, services and ingress.\n• Use Helm and secrets management.\n• Add automated rollbacks and health checks.\n• Study observability, SLOs and incident response.\n4. Practice projects\n• Automate tests and deployment for a small app.\n• Deploy the same app with Docker and then with Kubernetes.\n• Build a monitoring dashboard and write a simple runbook.\n5. Interview preparation\n• CI vs CD — explain the difference.\n• Docker container vs virtual machine.\n• Explain a pipeline you built and what it automated.\n• Kubernetes pod vs node.\n• How would you debug a failed deployment?"
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

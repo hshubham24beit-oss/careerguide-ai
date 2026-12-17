@@ -1,0 +1,29 @@
+{
+  "id": "626a4b1b-75cd-4466-821d-c2b201b7dce4",
+  "name": "Roadmap.Data Scientist",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Data Scientist. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn Python fundamentals and NumPy basics.\n• Study statistics: probability, distributions, sampling and hypothesis testing.\n• Learn pandas for loading and cleaning data.\n• Make basic plots and practice asking good questions of data.\n2. Intermediate level\n• Learn the scikit-learn workflow: split, fit, predict, evaluate.\n• Study supervised learning: linear/logistic regression, trees, random forest.\n• Understand train/test split, cross-validation and metrics.\n• Practice feature engineering on a real dataset.\n3. Advanced level\n• Learn unsupervised learning (clustering, dimensionality reduction).\n• Tune models and handle overfitting; learn gradient boosting basics.\n• Study model interpretation (feature importance, SHAP basics).\n• Learn experiment tracking and the basics of putting a model behind an API.\n4. Practice projects\n• Predict house prices and explain your metrics honestly.\n• Build a churn prediction model with a clear business recommendation.\n• Segment customers and describe each segment in plain language.\n5. Interview preparation\n• Explain bias-variance tradeoff and overfitting.\n• When do you use precision, recall, F1 or ROC-AUC?\n• What is data leakage and how do you avoid it?\n• Explain your model to a non-technical person.\n• Solve a small SQL + Python data task."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

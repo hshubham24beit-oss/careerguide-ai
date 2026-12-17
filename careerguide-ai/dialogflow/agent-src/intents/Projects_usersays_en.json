@@ -1,0 +1,50 @@
+[
+  {
+    "id": "8e9f1f97-7236-4a4b-8a6d-c831343e7c4f",
+    "data": [
+      {
+        "text": "projects for this role",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "0874cca0-5304-455f-8246-fe9d0860e84b",
+    "data": [
+      {
+        "text": "project ideas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "7a5cbf24-e43e-4599-85ad-96c44bf20d8b",
+    "data": [
+      {
+        "text": "what projects should I build",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "15d3821f-1a1a-446f-9f33-0e0beb4ff741",
+    "data": [
+      {
+        "text": "practice projects",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

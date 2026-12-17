@@ -1,0 +1,29 @@
+{
+  "id": "2913f5cf-a621-46b4-acd4-14043469b62b",
+  "name": "Career.Detail.Android Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Android Developer role.\n\nWhat the role involves\nBuilds apps for Android phones and tablets, covering UI, local data, APIs, lifecycle and performance.\nKey skills to build\n• Kotlin (or Java)\n• Android SDK\n• XML layouts or Jetpack Compose\n• Activity lifecycle\n• Lists (RecyclerView)\n• APIs & JSON\n• Local storage (SQLite / Room)\n• Debugging\n• Git\n• Material Design basics\nTools & technologies\n• Android Studio\n• Kotlin\n• Jetpack Compose\n• Gradle\n• Android Emulator\n• Firebase free tier\n• Retrofit\n• Room\n• Git\nGood beginner projects\n• Notes app with local storage\n• Weather app using a public API\n• To-do app with reminders\n• Recipe app using Firebase\n• A simple portfolio app\nCareer progression\nIntern → Junior Android Developer → Mid-level → Senior → Mobile Lead / Kotlin Multiplatform / Android Architect."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

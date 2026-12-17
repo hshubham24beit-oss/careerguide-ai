@@ -1,0 +1,29 @@
+{
+  "id": "4613db2b-b2fc-4757-a073-edd1e1ba018c",
+  "name": "Career.Detail.Backend Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Backend Developer role.\n\nWhat the role involves\nBuilds server-side logic, databases and APIs. Handles data, authentication, security and performance behind the scenes.\nKey skills to build\n• One language (Node.js, Python, Java or Go)\n• REST / GraphQL API design\n• Databases (SQL and NoSQL)\n• Authentication & authorization\n• Security fundamentals\n• Caching basics\n• Testing\n• Git\n• Deployment basics\nTools & technologies\n• Node.js + Express\n• Python + FastAPI / Django\n• Java + Spring Boot\n• PostgreSQL\n• MongoDB\n• Redis\n• Postman\n• Docker\n• Git & GitHub\nGood beginner projects\n• REST API for a notes app\n• JWT-based login and roles system\n• Blog API with comments\n• Small e-commerce backend\n• Rate-limited URL shortener\nCareer progression\nIntern → Junior Backend Developer → Mid-level → Senior → Backend Architect / Tech Lead / Platform Engineer."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

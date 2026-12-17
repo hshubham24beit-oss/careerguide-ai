@@ -1,0 +1,86 @@
+[
+  {
+    "id": "54f23e81-5a85-4d83-8b76-0e3d5a1257ce",
+    "data": [
+      {
+        "text": "interview preparation",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "a40e6f70-b0ea-4a96-b6cf-d34435071d88",
+    "data": [
+      {
+        "text": "technical interview",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "2cf4cac7-5ba7-416d-b333-8de54dc6a558",
+    "data": [
+      {
+        "text": "coding round",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "ddf16ca1-1192-47cc-8028-11f7b96bd7a7",
+    "data": [
+      {
+        "text": "HR interview",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "fb0315e1-3d52-4312-a18b-a1f11dd0cc55",
+    "data": [
+      {
+        "text": "placement preparation",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "c33c0989-0b74-47e2-8124-6120783f4cc5",
+    "data": [
+      {
+        "text": "internship interview",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "534060e6-100d-4204-bccf-bfcf0adb1013",
+    "data": [
+      {
+        "text": "mock interview",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

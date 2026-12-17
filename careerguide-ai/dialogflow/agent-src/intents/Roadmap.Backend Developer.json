@@ -1,0 +1,29 @@
+{
+  "id": "7de8f63b-b474-4355-a0fc-e544a800fcec",
+  "name": "Roadmap.Backend Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Backend Developer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Pick one language (Python or Node.js is friendly for beginners).\n• Learn syntax, functions, files and error handling.\n• Understand HTTP requests, responses, status codes and JSON.\n• Build a small command-line app.\n2. Intermediate level\n• Learn Express or FastAPI and build REST endpoints.\n• Learn SQL and PostgreSQL; understand joins and indexes.\n• Implement signup/login with password hashing and JWT.\n• Add input validation, error handling and Postman tests.\n3. Advanced level\n• Learn ORMs and database migrations.\n• Add caching with Redis and background jobs.\n• Study OWASP Top 10 security basics.\n• Use Docker, CI/CD, automated tests and basic system design.\n4. Practice projects\n• Build a blog API with auth, comments and pagination.\n• Build an e-commerce backend with products, cart and orders.\n• Build a URL shortener with analytics and rate limiting.\n5. Interview preparation\n• REST vs GraphQL — when to use each.\n• HTTP status codes and idempotency.\n• SQL joins, indexes and slow-query basics.\n• JWT vs sessions; why we hash passwords.\n• Design an API for a simple app on the spot."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "f564719d-3463-46af-9bb1-91c99d0cbe23",
+  "name": "Career.Detail.Data Analyst",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Data Analyst role.\n\nWhat the role involves\nTurns raw data into clear insights using cleaning, analysis, visualization and storytelling so teams can make better decisions.\nKey skills to build\n• Excel / Google Sheets\n• SQL\n• Python (pandas)\n• Data visualization\n• Basic statistics\n• Dashboarding\n• Communication\n• Problem framing\nTools & technologies\n• Excel\n• PostgreSQL / MySQL\n• Python (pandas, matplotlib)\n• Power BI / Tableau / Looker Studio\n• Jupyter Notebook\n• GitHub\nGood beginner projects\n• Sales performance dashboard\n• Survey or feedback analysis\n• Exploratory analysis of a public dataset\n• Movie or music dataset exploration\n• KPI report for a fictional business\nCareer progression\nIntern / Analyst → Junior Data Analyst → Mid-level → Senior → Analytics Lead / BI Manager / Data Product role."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

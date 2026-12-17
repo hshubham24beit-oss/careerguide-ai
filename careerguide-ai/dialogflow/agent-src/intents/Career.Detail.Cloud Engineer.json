@@ -1,0 +1,29 @@
+{
+  "id": "0aacaca2-da13-4a1f-adcc-0d82d0d2f429",
+  "name": "Career.Detail.Cloud Engineer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Cloud Engineer role.\n\nWhat the role involves\nDeploys and manages applications and infrastructure on cloud platforms, focusing on reliability, scaling, cost and security.\nKey skills to build\n• Linux & shell\n• Networking basics\n• One cloud platform (AWS / Azure / GCP)\n• IAM\n• Containers\n• Infrastructure as code\n• Monitoring\n• Scripting\n• CI/CD basics\nTools & technologies\n• AWS Free Tier (or Azure/GCP)\n• Docker\n• Terraform (basics)\n• Linux\n• Git & GitHub Actions\n• CloudWatch / Grafana\n• Kubernetes (basics)\nGood beginner projects\n• Static site hosted on object storage + CDN\n• Containerized app deployed to a free tier\n• Infrastructure script written with Terraform\n• Monitoring dashboard with alerts\n• A documented, cost-conscious architecture diagram\nCareer progression\nIntern → Junior Cloud Engineer → Mid-level → Senior → Cloud Architect / Platform Engineer / DevOps Lead."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

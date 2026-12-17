@@ -1,0 +1,62 @@
+[
+  {
+    "id": "427bbed2-2e12-4c10-91dd-d5cec1f15472",
+    "data": [
+      {
+        "text": "six month plan",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "93eeb32a-2dd4-4993-ac68-37d79b6589a3",
+    "data": [
+      {
+        "text": "6 month roadmap",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "00b44400-fe44-4ec9-80ae-3e1c1607e67c",
+    "data": [
+      {
+        "text": "six month study plan",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "fa4317ef-ec8e-4944-9c15-3e65bd7e8ee8",
+    "data": [
+      {
+        "text": "plan for next six months",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "775f3e34-528a-4012-a3b8-d0067e70451e",
+    "data": [
+      {
+        "text": "6-month learning plan",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

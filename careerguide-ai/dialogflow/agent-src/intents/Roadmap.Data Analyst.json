@@ -1,0 +1,29 @@
+{
+  "id": "b92877dc-1d2d-41ee-a4b5-9c4650b3c1f8",
+  "name": "Roadmap.Data Analyst",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Data Analyst. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn spreadsheet formulas, pivot tables and charts.\n• Learn SQL: SELECT, WHERE, GROUP BY, ORDER BY and JOIN.\n• Learn basic statistics: mean, median, spread and distributions.\n• Start Python basics (variables, lists, functions).\n2. Intermediate level\n• Use pandas to clean, filter and merge data.\n• Learn which chart fits which question; avoid misleading visuals.\n• Build one dashboard in Power BI, Tableau or Looker Studio.\n• Publish an analysis of a public dataset on GitHub.\n3. Advanced level\n• Advanced SQL: window functions and CTEs.\n• Learn A/B testing and experiment basics.\n• Practice data storytelling: insight → evidence → recommendation.\n• Automate a repeated report and learn basic regression concepts.\n4. Practice projects\n• Build a sales dashboard with filters and 3 written insights.\n• Analyze a public dataset and answer 3 clear business questions.\n• Clean a messy CSV and document every cleaning decision.\n5. Interview preparation\n• Write SQL queries involving JOIN and GROUP BY.\n• How do you handle missing or duplicate data?\n• Which chart would you use for this data and why?\n• Tell me one insight you found in a dataset.\n• Explain a metric or KPI you would track for an app."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1403ef0a-30a7-4108-9911-d9223ae314c1",
+    "data": [
+      {
+        "text": "resume help",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "8e8f699b-ac35-481e-b8eb-575a8aca9cf1",
+    "data": [
+      {
+        "text": "improve my resume",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "bc7782ae-4b71-4041-9a02-f52fd33c6566",
+    "data": [
+      {
+        "text": "resume structure",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "ab643a5c-d78e-4222-b121-eef82412ac20",
+    "data": [
+      {
+        "text": "ATS tips",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "2cb276bb-fdb9-424c-9e64-e6c8a48886d7",
+    "data": [
+      {
+        "text": "project description in resume",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "ecb82d7d-55d6-4213-8a47-dba6fc61567d",
+    "data": [
+      {
+        "text": "review my cv",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

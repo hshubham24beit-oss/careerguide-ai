@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerGuide AI — Career Guidance Assistant</title>
+  <meta name="description" content="An AI-powered career guidance assistant for college students and fresh graduates." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">CG</div>
+        <div>
+          <h1>CareerGuide <span>AI</span></h1>
+          <p>Your career companion</p>
+        </div>
+      </div>
+
+      <div class="side-section">
+        <p class="side-label">WHAT I CAN DO</p>
+        <nav class="capability-nav" id="capabilityNav">
+          <button class="cap-item" data-send="Explore careers">
+            <span class="cap-icon">🧭</span><span>Explore careers</span>
+          </button>
+          <button class="cap-item" data-send="Build a skill roadmap">
+            <span class="cap-icon">🗺️</span><span>Skill roadmaps</span>
+          </button>
+          <button class="cap-item" data-send="Show learning resources">
+            <span class="cap-icon">📚</span><span>Learning resources</span>
+          </button>
+          <button class="cap-item" data-send="Help me prepare for interviews">
+            <span class="cap-icon">🎤</span><span>Interview prep</span>
+          </button>
+          <button class="cap-item" data-send="Help me with my resume">
+            <span class="cap-icon">📄</span><span>Resume guidance</span>
+          </button>
+          <button class="cap-item" data-send="Suggest a career for me">
+            <span class="cap-icon">✨</span><span>Personalized suggestions</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="side-section side-growing">
+        <p class="side-label">QUICK CAREERS</p>
+        <div class="quick-careers" id="quickCareers"></div>
+      </div>
+
+      <div class="side-footer">
+        <div class="status"><span class="status-dot"></span> Online & ready</div>
+        <button class="clear-btn" id="clearChat" title="Clear conversation">↺ New chat</button>
+      </div>
+    </aside>
+
+    <!-- Main chat -->
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="chat-header-info">
+          <div class="avatar bot-avatar" aria-hidden="true">🤖</div>
+          <div>
+            <h2>CareerGuide AI</h2>
+            <p>Always here to help · Beginner friendly</p>
+          </div>
+        </div>
+        <button class="menu-btn mobile-only" id="mobileMenu" aria-label="Open capabilities">☰</button>
+      </header>
+
+      <div class="messages" id="messages" role="log" aria-live="polite"></div>
+
+      <div class="composer-wrap">
+        <div class="composer" id="composer">
+          <textarea id="userInput" rows="1" placeholder="Ask me about careers, skills, interviews, resume…"></textarea>
+          <button id="sendBtn" class="send-btn" aria-label="Send message">Send ➤</button>
+        </div>
+        <p class="composer-note">Press <kbd>Enter</kbd> to send · <kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "id": "e4f18124-878e-45db-a79a-15ee62f6d5b6",
+  "name": "Roadmap.Cloud Engineer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Cloud Engineer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn Linux commands and shell scripting basics.\n• Revise networking: IP, DNS, HTTP and ports.\n• Pick one cloud free tier and deploy a simple VM and a static site.\n• Learn IAM users, roles and the principle of least privilege.\n2. Intermediate level\n• Learn Docker images, volumes and networking.\n• Use managed databases and object storage.\n• Build CI/CD with GitHub Actions.\n• Add monitoring, alerts and basic Terraform.\n3. Advanced level\n• Learn Kubernetes fundamentals (pods, services, deployments).\n• Study high availability, autoscaling and backups.\n• Practice security hardening and cost optimization.\n• Learn disaster recovery planning. Add a certification only if it fits your goal — never claim one you have not earned.\n4. Practice projects\n• Deploy a containerized app with a managed database.\n• Write Terraform for a small environment and document it.\n• Create a monitoring dashboard with at least two useful alerts.\n5. Interview preparation\n• What is IAM and why does least privilege matter?\n• Region vs availability zone.\n• Docker container vs virtual machine.\n• How would you deploy a simple web app on the cloud?\n• What is a load balancer and when would you use one?"
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cdaf3218-4aa6-4fec-87c9-a4a984d9579e",
+  "name": "Career.Detail.Full-Stack Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Full-Stack Developer role.\n\nWhat the role involves\nBuilds both the visible part of an application (frontend) and the server/database behind it (backend), then connects them into one working product.\nKey skills to build\n• HTML & CSS\n• JavaScript\n• A frontend framework such as React\n• A backend language such as Node.js, Python or Java\n• REST APIs\n• SQL and NoSQL databases\n• Git\n• Authentication basics\n• Deployment basics\nTools & technologies\n• VS Code\n• React\n• Node.js + Express\n• Django / Flask / FastAPI\n• PostgreSQL / MongoDB\n• Postman\n• Git & GitHub\n• Docker (basics)\n• Vercel / Render\nGood beginner projects\n• Personal portfolio website\n• To-do app with login\n• Blog or content management system\n• Mini e-commerce app with cart and mock payments\n• URL shortener with click tracking\nCareer progression\nIntern → Junior Full-Stack Developer → Mid-level → Senior → Tech Lead / Engineering Manager / Freelancer."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

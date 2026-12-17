@@ -1,0 +1,29 @@
+{
+  "id": "d61173d2-7c5f-48fa-8051-854ddf2612ae",
+  "name": "Personalized",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "I'd be happy to suggest a direction. I'll ask 5 short questions — answer in your own words.\n\nQuestion 1 of 5: What is your current education? (for example, 2nd-year B.Tech, B.Sc final year, diploma, recent graduate)"
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

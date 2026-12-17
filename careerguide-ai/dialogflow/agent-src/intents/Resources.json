@@ -1,0 +1,29 @@
+{
+  "id": "999bc52d-5788-46e3-8e2e-ffc05009323c",
+  "name": "Resources",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here are some free, reliable useful learning resources:\n\n• freeCodeCamp — https://www.freecodecamp.org/\n• MDN Web Docs — https://developer.mozilla.org/\n• Roadmap.sh — https://roadmap.sh/\n• CS50 (Harvard) — free intro to CS — https://cs50.harvard.edu/\n• National Career Service (India) — https://www.ncs.gov.in/\n• GitHub — https://github.com/\n\nTip: pick one resource and finish it — jumping between too many courses slows progress. Official documentation is always a good final reference.\n\nYou can also browse the National Career Service — https://www.ncs.gov.in/ for career information and opportunities."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

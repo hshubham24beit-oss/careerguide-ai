@@ -1,0 +1,29 @@
+{
+  "id": "02e6ddbe-64a7-45ca-970f-2d2d476d0b3a",
+  "name": "Roadmap.Full-Stack Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Full-Stack Developer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn HTML semantics and CSS (box model, Flexbox, Grid) by rebuilding a simple page.\n• Learn JavaScript fundamentals: variables, functions, arrays, DOM events.\n• Learn Git and GitHub: clone, commit, push, pull requests.\n• Build and deploy a static portfolio site.\n2. Intermediate level\n• Learn React: components, props, state and hooks.\n• Learn a backend framework (Express or FastAPI) and design REST APIs.\n• Learn SQL and one NoSQL database; understand basic data modelling.\n• Add authentication (password hashing + JWT) and connect frontend to backend.\n3. Advanced level\n• Add TypeScript for safer code.\n• Write tests (unit + a few UI tests) and learn debugging tools.\n• Use Docker, CI/CD and environment variables properly.\n• Learn performance basics, system design fundamentals and cloud monitoring.\n4. Practice projects\n• Build a full-stack blog with login, comments and roles.\n• Build an e-commerce mini app with product listing, cart and order history.\n• Build a dashboard that reads real data from an API and shows charts.\n5. Interview preparation\n• Explain one project end-to-end: problem, architecture, your contribution, result.\n• JavaScript fundamentals: closures, promises, async/await, event loop.\n• React hooks, re-renders and state management.\n• HTTP methods, status codes and REST API design.\n• SQL queries (JOIN, GROUP BY) and basic debugging questions."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

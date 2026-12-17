@@ -1,0 +1,62 @@
+[
+  {
+    "id": "168dd3d9-be46-4683-a4d0-9fbf1bc1be86",
+    "data": [
+      {
+        "text": "what can you do",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "2226001d-7236-4826-9f1f-b3a7b421984e",
+    "data": [
+      {
+        "text": "help",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "67b28212-41ac-4260-891e-f8d8c6c5b73a",
+    "data": [
+      {
+        "text": "options",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "9f95d6fc-812f-47cd-a5fb-2d6548f067b1",
+    "data": [
+      {
+        "text": "show menu",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "ff04471f-c4e1-47ba-b538-7dab869d294d",
+    "data": [
+      {
+        "text": "your capabilities",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

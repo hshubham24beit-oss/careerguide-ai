@@ -1,0 +1,29 @@
+{
+  "id": "dc4f4819-df0d-434e-942d-3511c2ff01b4",
+  "name": "Career.Detail.Frontend Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Frontend Developer role.\n\nWhat the role involves\nBuilds the screens users see and interact with. Focus is on layout, responsiveness, accessibility and smooth interactions.\nKey skills to build\n• HTML\n• CSS\n• JavaScript\n• React / Angular / Vue\n• Responsive design\n• Accessibility basics\n• Browser DevTools\n• Git\n• Basic UI/UX sense\n• Web performance basics\nTools & technologies\n• VS Code\n• React\n• Tailwind CSS\n• Figma (for reading designs)\n• Chrome DevTools\n• Vite\n• Git & GitHub\n• Storybook (optional)\nGood beginner projects\n• Responsive personal portfolio\n• Weather app using a public API\n• Analytics dashboard UI\n• Reusable component library\n• A faithful landing page rebuild\nCareer progression\nIntern → Junior Frontend Developer → Mid-level → Senior → UI Engineer / Design Engineer / Frontend Architect."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

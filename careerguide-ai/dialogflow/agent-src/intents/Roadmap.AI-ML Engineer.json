@@ -1,0 +1,29 @@
+{
+  "id": "ffaec29a-2158-4e76-9469-90cf2bb4fe1b",
+  "name": "Roadmap.AI/ML Engineer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for AI/ML Engineer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Strengthen Python and basic math (vectors, matrices, derivatives).\n• Learn classic ML with scikit-learn before deep learning.\n• Understand training vs validation vs test sets.\n• Train a simple classifier and measure it properly.\n2. Intermediate level\n• Learn deep learning with PyTorch: tensors, autograd, training loops.\n• Understand CNNs, RNNs and the idea behind transformers.\n• Use Hugging Face models and try fine-tuning on a small task.\n• Build a clean training script with saved artifacts and metrics.\n3. Advanced level\n• Serve a model with FastAPI and package it with Docker.\n• Track experiments with MLflow; version your data and models.\n• Learn GPU basics, batching and inference optimization.\n• Study monitoring, data drift, prompt engineering and RAG patterns.\n4. Practice projects\n• Build an image classifier and deploy it behind an API.\n• Build a small RAG chatbot over a few documents you own.\n• Fine-tune a text model for a narrow task and document results.\n5. Interview preparation\n• Explain gradient descent in simple terms.\n• When would you use a CNN vs a transformer?\n• How do you detect and fix overfitting?\n• How would you deploy and monitor a model?\n• Fine-tuning vs prompt engineering — tradeoffs."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

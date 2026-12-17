@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e3be9327-36bb-47f8-83b1-33c7af6c0d91",
+    "data": [
+      {
+        "text": "ask me a mock question",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "c15ddc80-019c-4401-810b-8f8878b7d666",
+    "data": [
+      {
+        "text": "quiz me",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "97620108-4d2a-4107-b510-8ce150abe784",
+    "data": [
+      {
+        "text": "give me a practice question",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

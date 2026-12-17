@@ -1,0 +1,29 @@
+{
+  "id": "9f6bd191-a40e-47f7-a611-6643d7a3f4a8",
+  "name": "Roadmap.Android Developer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Android Developer. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn Kotlin basics: variables, functions, classes, null safety.\n• Install Android Studio and run a Hello World app on an emulator.\n• Build layouts in XML or Compose; understand basic views.\n• Build a simple counter or calculator app.\n2. Intermediate level\n• Understand the activity lifecycle and navigation.\n• Build lists with RecyclerView or LazyColumn.\n• Fetch data from an API with Retrofit and parse JSON.\n• Store data locally with Room or SQLite.\n3. Advanced level\n• Learn Jetpack Compose more deeply and MVVM architecture.\n• Use coroutines and flows for background work.\n• Integrate Firebase and add basic tests.\n• Study performance, memory and app publishing basics.\n4. Practice projects\n• Build a notes app with Room and a clean UI.\n• Build a weather app with an API, loading and error states.\n• Build a small app using Firebase auth and Firestore.\n5. Interview preparation\n• Explain the Android activity lifecycle.\n• RecyclerView vs ListView.\n• What are coroutines and why use them?\n• How do you store data locally in Android?\n• Walk me through an app you built and one bug you fixed."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

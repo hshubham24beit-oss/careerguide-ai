@@ -1,0 +1,29 @@
+{
+  "id": "8add6e7b-9275-4c94-901b-335234be83f7",
+  "name": "Roadmap.Cybersecurity Analyst",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here is a beginner-friendly skill roadmap for Cybersecurity Analyst. Move step by step — you don't need to learn everything at once.\n\n1. Beginner level\n• Learn TCP/IP, DNS, HTTP and basic networking.\n• Get comfortable with the Linux command line.\n• Learn the CIA triad and common threat types.\n• Start beginner security labs and take careful notes.\n2. Intermediate level\n• Study the OWASP Top 10 with a safe practice app.\n• Learn Nmap and Wireshark basics.\n• Practice reading logs in ELK or Splunk free tiers.\n• Learn basic Python scripting for security tasks.\n3. Advanced level\n• Practice incident response steps: detect, contain, investigate, recover.\n• Learn IAM and cloud security basics.\n• Automate simple repetitive tasks with scripts.\n• Write clear reports — communication is a big part of the job.\n4. Practice projects\n• Set up a small lab and document 3 attacks and 3 defenses.\n• Scan a deliberately vulnerable practice app and write a report.\n• Analyze a packet capture and explain what happened.\n5. Interview preparation\n• What is the CIA triad?\n• Difference between a vulnerability, a threat and a risk.\n• How would you triage a suspicious alert?\n• Name common OWASP vulnerabilities and their fixes.\n• TCP vs UDP; explain one lab or CTF you genuinely solved."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

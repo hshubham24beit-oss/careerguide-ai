@@ -1,0 +1,29 @@
+{
+  "id": "cfd9ee9b-ac0d-4cec-9499-0ea5ac6c1b0a",
+  "name": "Career.Detail.Cybersecurity Analyst",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the Cybersecurity Analyst role.\n\nWhat the role involves\nProtects systems and data by monitoring threats, investigating incidents, finding vulnerabilities and improving security practices.\nKey skills to build\n• Networking basics (TCP/IP, DNS, HTTP)\n• Linux fundamentals\n• Security fundamentals (CIA triad)\n• Vulnerability assessment\n• Log analysis\n• Python or Bash scripting\n• Incident response\n• OWASP Top 10\n• Ethics and documentation\nTools & technologies\n• Wireshark\n• Nmap\n• OWASP ZAP / Burp Suite Community\n• ELK / Splunk (free options)\n• Linux\n• Python\n• TryHackMe beginner labs\nGood beginner projects\n• Small home lab with Linux and logs\n• Vulnerability scan report on a practice app\n• Packet capture analysis notes\n• Phishing awareness guide for students\n• CTF write-ups for labs you actually completed\nCareer progression\nIntern → Junior SOC Analyst → Mid-level → Senior → Security Engineer / Penetration Tester / SOC Manager."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

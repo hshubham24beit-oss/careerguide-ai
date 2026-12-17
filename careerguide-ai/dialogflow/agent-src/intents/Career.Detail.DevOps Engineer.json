@@ -1,0 +1,29 @@
+{
+  "id": "bd22e389-d2e0-4cca-8b3b-d546b942908c",
+  "name": "Career.Detail.DevOps Engineer",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here's an overview of the DevOps Engineer role.\n\nWhat the role involves\nConnects development and operations by automating builds, tests and deployments so teams ship software faster and more safely.\nKey skills to build\n• Linux & scripting\n• Git workflows\n• CI/CD\n• Docker\n• Kubernetes\n• Infrastructure as code\n• Monitoring & logging\n• Cloud basics\n• Collaboration\nTools & technologies\n• Git & GitHub\n• GitHub Actions / Jenkins\n• Docker\n• Kubernetes\n• Terraform\n• Prometheus & Grafana\n• Linux\n• AWS / GCP basics\nGood beginner projects\n• CI/CD pipeline for a sample app\n• Dockerized app deployed to a free tier\n• Kubernetes manifests for a small service\n• Monitoring dashboard with alerts\n• Infrastructure defined with Terraform\nCareer progression\nIntern → Junior DevOps Engineer → Mid-level → Senior → Platform Engineer / SRE / DevOps Architect."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}

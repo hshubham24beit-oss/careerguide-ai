@@ -1,0 +1,29 @@
+{
+  "id": "10b79d8d-abbc-4d45-9fb8-6ce9c880b72e",
+  "name": "Default Fallback Intent",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "I'm sorry, I couldn't understand your question.\n\nI can help you with:\n• Career guidance\n• Technical skill roadmaps\n• Learning resources\n• Interview preparation\n• Resume improvement\n\nCould you please rephrase your question?"
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": true,
+  "events": []
+}

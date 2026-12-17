@@ -1,0 +1,29 @@
+{
+  "id": "3df9d9b7-1761-40ae-be8a-fa087c3e4ca2",
+  "name": "Career.Explore",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "speech": "Here are the career paths I can guide you through:\n\n1. Full-Stack Developer\n2. Frontend Developer\n3. Backend Developer\n4. Data Analyst\n5. Data Scientist\n6. AI/ML Engineer\n7. Cybersecurity Analyst\n8. Cloud Engineer\n9. DevOps Engineer\n10. Android Developer\n\nTell me a role name to see what it involves, the skills needed, tools, projects and progression."
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "lastUpdate": 1797521889,
+  "fallbackIntent": false,
+  "events": []
+}
